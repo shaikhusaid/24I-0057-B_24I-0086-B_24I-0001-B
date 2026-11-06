@@ -1,0 +1,170 @@
+[
+ {
+  "file": "valid_A_case06.xlsx",
+  "case": "4-06",
+  "expect": "PASS",
+  "rule": "",
+  "defect": "unchanged copy of a valid case"
+ },
+ {
+  "file": "broken_A1_extra_sheet.xlsx",
+  "case": "4-06",
+  "expect": "FAIL",
+  "rule": "V1",
+  "defect": "an extra sheet 'notes' is added to the workbook"
+ },
+ {
+  "file": "broken_A2_tier.xlsx",
+  "case": "4-06",
+  "expect": "FAIL",
+  "rule": "V1",
+  "defect": "tier of case 06 written as 'M' instead of 'S'"
+ },
+ {
+  "file": "broken_A3_crate_weight.xlsx",
+  "case": "4-06",
+  "expect": "FAIL",
+  "rule": "V2",
+  "defect": "crate 3 weighs 25 kg (range 1..20)"
+ },
+ {
+  "file": "broken_A4_road_end.xlsx",
+  "case": "4-06",
+  "expect": "FAIL",
+  "rule": "V3",
+  "defect": "road 0 ends at location V, which does not exist"
+ },
+ {
+  "file": "broken_A5_waves_overlap.xlsx",
+  "case": "4-06",
+  "expect": "FAIL",
+  "rule": "V4",
+  "defect": "a road of wave 0 is also put into wave 1"
+ },
+ {
+  "file": "broken_A6_claim_cargo.xlsx",
+  "case": "4-06",
+  "expect": "FAIL",
+  "rule": "V5",
+  "defect": "claims.cargo_opt raised by 5 above the true optimum"
+ },
+ {
+  "file": "broken_A7_tour_length.xlsx",
+  "case": "4-06",
+  "expect": "FAIL",
+  "rule": "V6",
+  "defect": "tour_length is 1 more than the planted tour measures"
+ },
+ {
+  "file": "broken_A8_delta_penalty.xlsx",
+  "case": "4-06",
+  "expect": "FAIL",
+  "rule": "V7",
+  "defect": "every penalty set to 1, so < 40% of locations have penalty >= 2"
+ },
+ {
+  "file": "valid_B_case22.xlsx",
+  "case": "4-22",
+  "expect": "PASS",
+  "rule": "",
+  "defect": "unchanged copy of a valid case"
+ },
+ {
+  "file": "broken_B1_header.xlsx",
+  "case": "4-22",
+  "expect": "FAIL",
+  "rule": "V1",
+  "defect": "header of sheet windows says 'window' instead of 'window_id'"
+ },
+ {
+  "file": "broken_B2_window_duration.xlsx",
+  "case": "4-22",
+  "expect": "FAIL",
+  "rule": "V2",
+  "defect": "window 5 lasts 600 minutes (range 5..480)"
+ },
+ {
+  "file": "broken_B3_alarm_id.xlsx",
+  "case": "4-22",
+  "expect": "FAIL",
+  "rule": "V3",
+  "defect": "alarm 6 repeats the id of alarm 5"
+ },
+ {
+  "file": "broken_B4_disconnected.xlsx",
+  "case": "4-22",
+  "expect": "FAIL",
+  "rule": "V4",
+  "defect": "the only road of a leaf location is moved elsewhere, isolating it"
+ },
+ {
+  "file": "broken_B5_edit_bound.xlsx",
+  "case": "4-22",
+  "expect": "FAIL",
+  "rule": "V5",
+  "defect": "edit_bound is 1 below the true edit distance"
+ },
+ {
+  "file": "broken_B6_planted_safety.xlsx",
+  "case": "4-22",
+  "expect": "FAIL",
+  "rule": "V6",
+  "defect": "one planted switch flipped so that a safety rule is broken"
+ },
+ {
+  "file": "broken_B7_corridor_degree.xlsx",
+  "case": "4-22",
+  "expect": "FAIL",
+  "rule": "V7",
+  "defect": "five roads added to location 1: more than 4 roads at one location"
+ },
+ {
+  "file": "broken_B8_alarm_rate.xlsx",
+  "case": "4-22",
+  "expect": "FAIL",
+  "rule": "V2",
+  "defect": "all alarm ticks halved: more than 1.8 alarms per tick"
+ },
+ {
+  "file": "valid_C_case47.xlsx",
+  "case": "4-47",
+  "expect": "PASS",
+  "rule": "",
+  "defect": "unchanged copy of a valid case"
+ },
+ {
+  "file": "broken_C1_greedy_fits.xlsx",
+  "case": "4-47",
+  "expect": "FAIL",
+  "rule": "V8",
+  "defect": "capacity raised to 60% of the weight: the value/kg greedy is no longer <= 60% of optimal"
+ },
+ {
+  "file": "broken_C2_rations_sum.xlsx",
+  "case": "4-47",
+  "expect": "FAIL",
+  "rule": "V6",
+  "defect": "an extra ration item marked planted: planted sum != rations_target"
+ },
+ {
+  "file": "broken_C3_target_is_hq.xlsx",
+  "case": "4-47",
+  "expect": "FAIL",
+  "rule": "V3",
+  "defect": "target_1 set to 0, the HQ"
+ },
+ {
+  "file": "broken_C4_serial_7_digits.xlsx",
+  "case": "4-47",
+  "expect": "FAIL",
+  "rule": "V2",
+  "defect": "serial of crate 1 has 7 digits"
+ },
+ {
+  "file": "broken_C5_pattern_count.xlsx",
+  "case": "4-47",
+  "expect": "FAIL",
+  "rule": "V5",
+  "defect": "the count of pattern 1 is increased by one"
+ }
+]
