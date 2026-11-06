@@ -1,0 +1,221 @@
+LIFELINE validation report
+
+1. cases.xlsx
+
+File: cases.xlsx
+Content SHA-256: 1c59f151939bff0ae31f5436e8519975da9a25c6b4d5011f6ed4f37ba9813e99
+
+Sheets and headers: OK
+Case ids: 4-00 to 4-49, group seed 4: OK
+
+4-00 (tier S, Delta Flood): PASS
+4-01 (tier S, Mountain Earthquake): PASS
+4-02 (tier S, Coastal Cyclone): PASS
+4-03 (tier S, Urban Flash Flood): PASS
+4-04 (tier S, Landslide Corridor): PASS
+4-05 (tier S, Outbreak Camp): PASS
+4-06 (tier S, Delta Flood): PASS
+4-07 (tier S, Mountain Earthquake): PASS
+4-08 (tier S, Coastal Cyclone): PASS
+4-09 (tier S, Urban Flash Flood): PASS
+4-10 (tier S, Landslide Corridor): PASS
+4-11 (tier S, Outbreak Camp): PASS
+4-12 (tier S, Delta Flood): PASS
+4-13 (tier S, Mountain Earthquake): PASS
+4-14 (tier S, Coastal Cyclone): PASS
+4-15 (tier S, Urban Flash Flood): PASS
+4-16 (tier S, Landslide Corridor): PASS
+4-17 (tier S, Outbreak Camp): PASS
+4-18 (tier S, Delta Flood): PASS
+4-19 (tier S, Mountain Earthquake): PASS
+4-20 (tier M, Coastal Cyclone): PASS
+4-21 (tier M, Urban Flash Flood): PASS
+4-22 (tier M, Landslide Corridor): PASS
+4-23 (tier M, Outbreak Camp): PASS
+4-24 (tier M, Delta Flood): PASS
+4-25 (tier M, Mountain Earthquake): PASS
+4-26 (tier M, Coastal Cyclone): PASS
+4-27 (tier M, Urban Flash Flood): PASS
+4-28 (tier M, Landslide Corridor): PASS
+4-29 (tier M, Outbreak Camp): PASS
+4-30 (tier M, Delta Flood): PASS
+4-31 (tier M, Mountain Earthquake): PASS
+4-32 (tier M, Coastal Cyclone): PASS
+4-33 (tier M, Urban Flash Flood): PASS
+4-34 (tier M, Landslide Corridor): PASS
+4-35 (tier M, Outbreak Camp): PASS
+4-36 (tier M, Delta Flood): PASS
+4-37 (tier M, Mountain Earthquake): PASS
+4-38 (tier M, Coastal Cyclone): PASS
+4-39 (tier M, Urban Flash Flood): PASS
+4-40 (tier L, Landslide Corridor): PASS
+4-41 (tier L, Outbreak Camp): PASS
+4-42 (tier L, Delta Flood): PASS
+4-43 (tier L, Mountain Earthquake): PASS
+4-44 (tier L, Coastal Cyclone): PASS
+4-45 (tier L, Urban Flash Flood): PASS
+4-46 (tier X, Landslide Corridor): PASS
+4-47 (tier X, Outbreak Camp): PASS
+4-48 (tier X, Delta Flood): PASS
+4-49 (tier X, Mountain Earthquake): PASS
+
+Variety rules (V7):
+Rule 1: value/kg greedy not optimal in 13 tier S cases (need 5): 4-01, 4-02, 4-03, 4-04, 4-05, 4-06, 4-07, 4-09, 4-11, 4-13, 4-15, 4-17, 4-19
+Rule 2: fewest-roads route dearer than the cheapest in 12 tier S cases (need 5): 4-00, 4-01, 4-02, 4-03, 4-06, 4-07, 4-08, 4-11, 4-12, 4-14, 4-17, 4-18
+Rule 3: rules per switch in 26 tier M and L cases: 8 below 3.5 (need 5), 9 from 3.5 to 4.8 (need 8), 9 above 4.8 (need 5), 0 outside 2.5 to 6.0 (need 0)
+Rule 4: 0 identical modules of size 8 or more between two cases (need 0)
+
+Result: PASS, 50 of 50 cases pass
+
+2. Test copies in validator/tests/
+
+Each file holds one case. A valid copy must pass. A broken copy has one defect
+and must be rejected by the check named.
+
+valid_A_case06.xlsx (case 4-06)
+Defect: none (valid copy)
+Expected: PASS
+Result: PASS
+
+broken_A1_extra_sheet.xlsx (case 4-06)
+Defect: An extra sheet 'notes' is added to the workbook
+Expected: rejected by V1
+Result: rejected by V1
+  V1: sheets are not exactly the 20 required sheets in order; extra: ['notes']
+
+broken_A2_tier.xlsx (case 4-06)
+Defect: Tier of case 06 written as 'M' instead of 'S'
+Expected: rejected by V1
+Result: rejected by V1
+  V1: tier 'M' wrong for case 6 (must be S)
+
+broken_A3_crate_weight.xlsx (case 4-06)
+Defect: Crate 3 weighs 25 kg (range 1..20)
+Expected: rejected by V2
+Result: rejected by V2, V5
+  V2: crate weight: 1 value(s) outside 1..20, e.g. [25]
+  V5: claim cargo_opt = 542 but the optimum is 537
+
+broken_A4_road_end.xlsx (case 4-06)
+Defect: Road 0 ends at location V, which does not exist
+Expected: rejected by V3
+Result: rejected by V3, V4, V7
+  V3: road 0 (0, 11) refers to a location that does not exist
+  V4: not checked, malformed data (IndexError: list index out of range)
+  V7: not checked, malformed data (IndexError: list index out of range)
+
+broken_A5_waves_overlap.xlsx (case 4-06)
+Defect: A road of wave 0 is also put into wave 1
+Expected: rejected by V4
+Result: rejected by V4
+  V4: waves are not disjoint (a road is closed twice)
+
+broken_A6_claim_cargo.xlsx (case 4-06)
+Defect: Claims.cargo_opt raised by 5 above the true optimum
+Expected: rejected by V5
+Result: rejected by V5
+  V5: claim cargo_opt = 547 but the optimum is 542
+
+broken_A7_tour_length.xlsx (case 4-06)
+Defect: Tour_length is 1 more than the planted tour measures
+Expected: rejected by V6
+Result: rejected by V6
+  V6: tour_length 595 but the planted tour measures 594
+
+broken_A8_delta_penalty.xlsx (case 4-06)
+Defect: Every penalty set to 1, so < 40% of locations have penalty >= 2
+Expected: rejected by V7
+Result: rejected by V7
+  V7: study 1: 0/11 locations with penalty >= 2 (< 40%)
+
+valid_B_case22.xlsx (case 4-22)
+Defect: none (valid copy)
+Expected: PASS
+Result: PASS
+
+broken_B1_header.xlsx (case 4-22)
+Defect: Header of sheet windows says 'window' instead of 'window_id'
+Expected: rejected by V1
+Result: rejected by V1
+  V1: sheet windows: header ['case_id', 'window', 'start', 'finish', 'value'] != ['case_id', 'window_id', 'start', 'finish', 'value']
+
+broken_B2_window_duration.xlsx (case 4-22)
+Defect: Window 5 lasts 600 minutes (range 5..480)
+Expected: rejected by V2
+Result: rejected by V2
+  V2: window 5 (100, 700, value 58) breaks 0<=start<finish<=1440, duration 5..480 or value 1..100
+
+broken_B3_alarm_id.xlsx (case 4-22)
+Defect: Alarm 6 repeats the id of alarm 5
+Expected: rejected by V3
+Result: rejected by V3
+  V3: alarm_id is not 1, 2, ... without gaps or repeats
+
+broken_B4_disconnected.xlsx (case 4-22)
+Defect: The only road of a leaf location is moved elsewhere, isolating it
+Expected: rejected by V4
+Result: rejected by V4
+  V4: network not connected before closures (1 locations unreachable from HQ)
+
+broken_B5_edit_bound.xlsx (case 4-22)
+Defect: Edit_bound is 1 below the true edit distance
+Expected: rejected by V5
+Result: rejected by V5
+  V5: edit_bound 3 < true edit distance 4
+
+broken_B6_planted_safety.xlsx (case 4-22)
+Defect: One planted switch flipped so that a safety rule is broken
+Expected: rejected by V6
+Result: rejected by V6
+  V6: planted assignment breaks 3 rule(s), e.g. rule 37
+
+broken_B7_corridor_degree.xlsx (case 4-22)
+Defect: Five roads added to location 1: more than 4 roads at one location
+Expected: rejected by V7
+Result: rejected by V7
+  V7: study 5: a location has 8 roads (> 4)
+  V7: study 5: farthest location 19 roads from HQ (< floor(V/4) = 26)
+  V7: study 5: the union of all waves leaves every target reachable
+
+broken_B8_alarm_rate.xlsx (case 4-22)
+Defect: All alarm ticks halved: more than 1.8 alarms per tick
+Expected: rejected by V2
+Result: rejected by V2
+  V2: alarms per tick 3.207 outside 1.2..1.8
+
+valid_C_case47.xlsx (case 4-47)
+Defect: none (valid copy)
+Expected: PASS
+Result: PASS
+
+broken_C1_greedy_fits.xlsx (case 4-47)
+Defect: Capacity raised to 60% of the weight: the value/kg greedy is no longer <= 60% of optimal
+Expected: rejected by V8
+Result: rejected by V8
+  V8: trap 47: greedy reaches 512/512 = 100.0% (> 60%)
+
+broken_C2_rations_sum.xlsx (case 4-47)
+Defect: An extra ration item marked planted: planted sum != rations_target
+Expected: rejected by V6
+Result: rejected by V6
+  V6: planted rations sum to 5351, rations_target is 5334
+
+broken_C3_target_is_hq.xlsx (case 4-47)
+Defect: Target_1 set to 0, the HQ
+Expected: rejected by V3
+Result: rejected by V3
+  V3: target 0 is not an existing shelter/hospital other than the HQ
+
+broken_C4_serial_7_digits.xlsx (case 4-47)
+Defect: Serial of crate 1 has 7 digits
+Expected: rejected by V2
+Result: rejected by V2
+  V2: crate serial: 1 value(s) outside 10000000..99999999, e.g. [1234567]
+
+broken_C5_pattern_count.xlsx (case 4-47)
+Defect: The count of pattern 1 is increased by one
+Expected: rejected by V5
+Result: rejected by V5
+  V5: pattern 1 'ANTI'...: count 102 but it occurs 101 times
+
+Summary: cases.xlsx passes; 3 of 3 valid copies pass, 21 of 21 broken copies rejected by the expected check.
