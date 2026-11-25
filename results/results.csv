@@ -1,0 +1,119 @@
+module,experiment,algorithm,instance,size,size2,time_s,time_iqr_s,ops,mem_bytes,status,note
+A,knapsack_vary_n,dp,pool of 125 crates from 1-44,125,1000,0.0123571,0.000101,123823,269100,OK,value 6270; cells 123823; items 125
+A,knapsack_vary_n,dp,pool of 250 crates from 1-44,250,1000,0.0258148,1.75e-05,247709,408571,OK,value 9301; cells 247709; items 250
+A,knapsack_vary_n,dp,pool of 500 crates from 1-44,500,1000,0.053089,0.00122,495325,681497,OK,value 12833; cells 495325; items 500
+A,knapsack_vary_n,dp,pool of 1000 crates from 1-44,1000,1000,0.103687,0.00212,990735,1226826,OK,value 17932; cells 990735; items 1000
+A,knapsack_vary_n,dp,pool of 2000 crates from 1-44,2000,1000,0.209783,0.00373,1981078,2317421,OK,value 24370; cells 1981078; items 2000
+A,knapsack_vary_n,dp,pool of 4000 crates from 1-44,4000,1000,0.410321,0.00443,3969889,4500669,OK,value 26610; cells 3969889; items 4000
+A,knapsack_vary_n,greedy_ratio,pool of 125 crates from 1-44,125,1000,0.000168,6.7e-06,724,2224,OK,value 6265; comparisons 724; items 125; moves 875
+A,knapsack_vary_n,greedy_ratio,pool of 250 crates from 1-44,250,1000,0.0003735,8.3e-06,1698,4216,OK,value 9301; comparisons 1698; items 250; moves 2000
+A,knapsack_vary_n,greedy_ratio,pool of 500 crates from 1-44,500,1000,0.0009151,5.4e-06,3891,8452,OK,value 12827; comparisons 3891; items 500; moves 4500
+A,knapsack_vary_n,greedy_ratio,pool of 1000 crates from 1-44,1000,1000,0.0021586,1.44e-05,8757,16452,OK,value 17932; comparisons 8757; items 1000; moves 10000
+A,knapsack_vary_n,greedy_ratio,pool of 2000 crates from 1-44,2000,1000,0.0048124,2.33e-05,19481,32484,OK,value 24367; comparisons 19481; items 2000; moves 22000
+A,knapsack_vary_n,greedy_ratio,pool of 4000 crates from 1-44,4000,1000,0.0098037,1.83e-05,39945,64484,OK,value 26610; comparisons 39945; items 4000; moves 48000
+A,knapsack_vary_W,dp,pool of 1000 crates from 1-44,250,1000,0.0271581,5.39e-05,240735,351140,OK,value 8258; cells 240735; items 1000
+A,knapsack_vary_W,dp,pool of 1000 crates from 1-44,500,1000,0.0540067,0.000148,490735,672458,OK,value 12206; cells 490735; items 1000
+A,knapsack_vary_W,dp,pool of 1000 crates from 1-44,1000,1000,0.104863,0.00614,990735,1226826,OK,value 17932; cells 990735; items 1000
+A,knapsack_vary_W,dp,pool of 1000 crates from 1-44,2000,1000,0.201532,0.00247,1990735,2462276,OK,value 26032; cells 1990735; items 1000
+A,knapsack_vary_W,dp,pool of 1000 crates from 1-44,4000,1000,0.396314,0.011,3990735,4965536,OK,value 37266; cells 3990735; items 1000
+A,knapsack_vary_W,dp,pool of 1000 crates from 1-44,8000,1000,1.01197,0.227,7990735,10033830,OK,value 51005; cells 7990735; items 1000
+A,knapsack_vary_W,greedy_ratio,pool of 1000 crates from 1-44,250,1000,0.0021635,3.05e-05,8757,16452,OK,value 8257; comparisons 8757; items 1000; moves 10000
+A,knapsack_vary_W,greedy_ratio,pool of 1000 crates from 1-44,500,1000,0.0018953,9.4e-06,8757,16452,OK,value 12205; comparisons 8757; items 1000; moves 10000
+A,knapsack_vary_W,greedy_ratio,pool of 1000 crates from 1-44,1000,1000,0.0020994,1.8e-06,8757,16452,OK,value 17932; comparisons 8757; items 1000; moves 10000
+A,knapsack_vary_W,greedy_ratio,pool of 1000 crates from 1-44,2000,1000,0.0021793,6e-06,8757,16452,OK,value 26032; comparisons 8757; items 1000; moves 10000
+A,knapsack_vary_W,greedy_ratio,pool of 1000 crates from 1-44,4000,1000,0.002214,7.2e-06,8757,16452,OK,value 37256; comparisons 8757; items 1000; moves 10000
+A,knapsack_vary_W,greedy_ratio,pool of 1000 crates from 1-44,8000,1000,0.0021789,3.4e-06,8757,16452,OK,value 51005; comparisons 8757; items 1000; moves 10000
+C,windows_value,weighted_dp,pool of 250 windows from 1-44,250,,0.0004411,5.5e-06,3313,11152,OK,value 2725; cells 250; comparisons 3313; items 250; moves 2000
+C,windows_value,weighted_dp,pool of 500 windows from 1-44,500,,0.0012153,3.58e-05,7646,27068,OK,value 3853; cells 500; comparisons 7646; items 500; moves 4500
+C,windows_value,weighted_dp,pool of 1000 windows from 1-44,1000,,0.0029206,0.000139,17314,61020,OK,value 4794; cells 1000; comparisons 17314; items 1000; moves 10000
+C,windows_value,weighted_dp,pool of 2000 windows from 1-44,2000,,0.0057542,2.13e-05,37819,126300,OK,value 7277; cells 2000; comparisons 37819; items 2000; moves 22000
+C,windows_value,weighted_dp,pool of 4000 windows from 1-44,4000,,0.0139467,0.00031,84343,257564,OK,value 9306; cells 4000; comparisons 84343; items 4000; moves 48000
+C,windows_value,weighted_dp,pool of 8000 windows from 1-44,8000,,0.0283138,9.65e-05,180942,522684,OK,value 16186; cells 8000; comparisons 180942; items 8000; moves 104000
+C,windows_value,weighted_dp,pool of 16000 windows from 1-44,16000,,0.0642412,0.0025,379422,1083452,OK,value 63856; cells 16000; comparisons 379422; items 16000; moves 224000
+C,windows_value,value_first,pool of 250 windows from 1-44,250,,0.000406,6e-06,2806,4360,OK,value 2303; comparisons 2806; items 250; moves 2000; shifts 196
+C,windows_value,value_first,pool of 500 windows from 1-44,500,,0.0009852,1.17e-05,6269,8612,OK,value 2833; comparisons 6269; items 500; moves 4500; shifts 306
+C,windows_value,value_first,pool of 1000 windows from 1-44,1000,,0.0020374,9.8e-06,13613,16612,OK,value 2919; comparisons 13613; items 1000; moves 10000; shifts 350
+C,windows_value,value_first,pool of 2000 windows from 1-44,2000,,0.0050146,2e-05,30129,32644,OK,value 3990; comparisons 30129; items 2000; moves 22000; shifts 640
+C,windows_value,value_first,pool of 4000 windows from 1-44,4000,,0.0106583,7.18e-05,64837,64644,OK,value 4275; comparisons 64837; items 4000; moves 48000; shifts 749
+C,windows_value,value_first,pool of 8000 windows from 1-44,8000,,0.0222573,3.52e-05,144073,128644,OK,value 7941; comparisons 144073; items 8000; moves 104000; shifts 2099
+C,windows_value,value_first,pool of 16000 windows from 1-44,16000,,0.0467445,0.000159,342409,256644,OK,value 44439; comparisons 342409; items 16000; moves 224000; shifts 91949
+C,windows_count,earliest_finish,pool of 250 windows from 1-44,250,,0.0002791,3.6e-06,1675,4200,OK,value 44; comparisons 1675; items 250; moves 2000
+C,windows_count,earliest_finish,pool of 500 windows from 1-44,500,,0.0007087,1.81e-05,3853,8452,OK,value 62; comparisons 3853; items 500; moves 4500
+C,windows_count,earliest_finish,pool of 1000 windows from 1-44,1000,,0.0017461,7.32e-05,8711,16452,OK,value 76; comparisons 8711; items 1000; moves 10000
+C,windows_count,earliest_finish,pool of 2000 windows from 1-44,2000,,0.0039266,4.26e-05,18632,32484,OK,value 116; comparisons 18632; items 2000; moves 22000
+C,windows_count,earliest_finish,pool of 4000 windows from 1-44,4000,,0.007303,2.22e-05,42004,64484,OK,value 147; comparisons 42004; items 4000; moves 48000
+C,windows_count,earliest_finish,pool of 8000 windows from 1-44,8000,,0.0168148,0.000847,88267,128484,OK,value 261; comparisons 88267; items 8000; moves 104000
+C,windows_count,earliest_finish,pool of 16000 windows from 1-44,16000,,0.0375449,0.000814,178401,256484,OK,value 1039; comparisons 178401; items 16000; moves 224000
+C,windows_count,shortest_first,pool of 250 windows from 1-44,250,,0.0004637,8.4e-06,2990,4360,OK,value 43; comparisons 2990; items 250; moves 2000; shifts 395
+C,windows_count,shortest_first,pool of 500 windows from 1-44,500,,0.0011083,3.89e-05,6727,8612,OK,value 60; comparisons 6727; items 500; moves 4500; shifts 796
+C,windows_count,shortest_first,pool of 1000 windows from 1-44,1000,,0.0022992,1.25e-05,14920,16612,OK,value 75; comparisons 14920; items 1000; moves 10000; shifts 1311
+C,windows_count,shortest_first,pool of 2000 windows from 1-44,2000,,0.0053073,1.98e-05,32203,32644,OK,value 112; comparisons 32203; items 2000; moves 22000; shifts 2307
+C,windows_count,shortest_first,pool of 4000 windows from 1-44,4000,,0.0101072,0.000107,70704,64644,OK,value 141; comparisons 70704; items 4000; moves 48000; shifts 4318
+C,windows_count,shortest_first,pool of 8000 windows from 1-44,8000,,0.0245525,0.00173,156434,128644,OK,value 253; comparisons 156434; items 8000; moves 104000; shifts 11356
+C,windows_count,shortest_first,pool of 16000 windows from 1-44,16000,,0.0586239,0.000524,358631,256644,OK,value 1007; comparisons 358631; items 16000; moves 224000; shifts 231255
+B,routes_master,dijkstra,master case 1-02,8,13,9.3e-06,2e-06,13,552,OK,comparisons 26; edges_examined 26; moves 28; nodes_visited 8; queue_ops 20; relaxations 13
+B,routes_master,dijkstra,master case 15-26,32,41,3.57e-05,7e-07,41,1192,OK,comparisons 156; edges_examined 82; moves 158; nodes_visited 32; queue_ops 68; relaxations 41
+B,routes_master,dijkstra,master case 11-25,128,128,0.0001037,2.4e-06,128,6248,OK,comparisons 474; edges_examined 256; moves 518; nodes_visited 128; queue_ops 256; relaxations 128
+B,routes_master,dijkstra,master case 56-47,511,511,0.0002463,3.6e-06,511,28844,OK,comparisons 5; edges_examined 1022; moves 11; nodes_visited 511; queue_ops 1024; relaxations 511
+B,routes_master,dijkstra,master case 4-48,2055,2363,0.0014554,6.7e-06,2363,116364,OK,comparisons 3015; edges_examined 4726; moves 4243; nodes_visited 2055; queue_ops 4208; relaxations 2363
+B,routes_master,dijkstra,"synthetic graph, seed 4, E = 1.5 V",4096,6143,0.0123356,8.97e-05,6143,356296,OK,comparisons 88358; edges_examined 12286; moves 88763; nodes_visited 4096; queue_ops 9390; relaxations 6143
+B,routes_master,bellman_ford,master case 1-02,8,13,6.5e-06,1e-06,52,464,OK,edges_examined 52; passes 2; relaxations 52
+B,routes_master,bellman_ford,master case 15-26,32,41,2.37e-05,1.8e-06,213,1328,OK,edges_examined 213; passes 3; relaxations 213
+B,routes_master,bellman_ford,master case 11-25,128,128,0.0003384,7e-07,3840,7440,OK,edges_examined 3840; passes 15; relaxations 3840
+B,routes_master,bellman_ford,master case 56-47,511,511,0.0002488,6.6e-06,2044,41372,OK,edges_examined 2044; passes 2; relaxations 2044
+B,routes_master,bellman_ford,master case 4-48,2055,2363,0.236391,0.0114,2043304,395188,OK,edges_examined 2043304; passes 791; relaxations 2043304
+B,routes_master,bellman_ford,"synthetic graph, seed 4, E = 1.5 V",4096,6143,0.0101207,0.000217,110574,1170020,OK,edges_examined 110574; passes 9; relaxations 110574
+B,routes_master,bfs,master case 1-02,8,13,3e-06,8e-07,26,944,OK,edges_examined 26; max_queue 5; nodes_visited 8
+B,routes_master,bfs,master case 15-26,32,41,7.7e-06,8e-07,82,1328,OK,edges_examined 82; max_queue 12; nodes_visited 32
+B,routes_master,bfs,master case 11-25,128,128,2.48e-05,7e-07,256,3384,OK,edges_examined 256; max_queue 11; nodes_visited 128
+B,routes_master,bfs,master case 56-47,511,511,0.0001013,4.9e-06,1022,17204,OK,edges_examined 1022; max_queue 2; nodes_visited 511
+B,routes_master,bfs,master case 4-48,2055,2363,0.0005267,1.94e-05,4726,89844,OK,edges_examined 4726; max_queue 6; nodes_visited 2055
+B,routes_master,bfs,"synthetic graph, seed 4, E = 1.5 V",4096,6143,0.0012729,3.13e-05,12286,192736,OK,edges_examined 12286; max_queue 1404; nodes_visited 4096
+B,routes_corridor,dijkstra,"synthetic corridor, seed 4, E = 1.1 V",250,274,0.0001202,5.6e-06,274,14136,OK,comparisons 58; edges_examined 548; moves 90; nodes_visited 250; queue_ops 512; relaxations 274
+B,routes_corridor,dijkstra,"synthetic corridor, seed 4, E = 1.1 V",500,549,0.0002511,1.6e-05,549,28228,OK,comparisons 126; edges_examined 1098; moves 217; nodes_visited 500; queue_ops 1032; relaxations 549
+B,routes_corridor,dijkstra,"synthetic corridor, seed 4, E = 1.1 V",1000,1099,0.000577,6.51e-05,1099,56292,OK,comparisons 239; edges_examined 2198; moves 415; nodes_visited 1000; queue_ops 2050; relaxations 1099
+B,routes_corridor,dijkstra,"synthetic corridor, seed 4, E = 1.1 V",2000,2199,0.0022619,3.9e-05,2199,112748,OK,comparisons 448; edges_examined 4398; moves 768; nodes_visited 2000; queue_ops 4094; relaxations 2199
+B,routes_corridor,dijkstra,"synthetic corridor, seed 4, E = 1.1 V",4000,4399,0.002227,8.31e-05,4399,336436,OK,comparisons 950; edges_examined 8798; moves 1648; nodes_visited 4000; queue_ops 8242; relaxations 4399
+B,routes_corridor,bellman_ford,"synthetic corridor, seed 4, E = 1.1 V",250,274,0.0036848,8.3e-06,31720,16688,OK,edges_examined 31720; passes 114; relaxations 31720
+B,routes_corridor,bellman_ford,"synthetic corridor, seed 4, E = 1.1 V",500,549,0.0142273,0.000163,124761,40492,OK,edges_examined 124761; passes 224; relaxations 124761
+B,routes_corridor,bellman_ford,"synthetic corridor, seed 4, E = 1.1 V",1000,1099,0.0571115,0.00164,508655,104220,OK,edges_examined 508655; passes 453; relaxations 508655
+B,routes_corridor,bellman_ford,"synthetic corridor, seed 4, E = 1.1 V",2000,2199,0.221972,0.0046,1971394,361564,OK,edges_examined 1971394; passes 898; relaxations 1971394
+B,routes_corridor,bellman_ford,"synthetic corridor, seed 4, E = 1.1 V",4000,4399,0.99202,0.0206,8465326,988860,OK,edges_examined 8465326; passes 1869; relaxations 8465326
+F,cable_master,kruskal,master case 1-02,8,13,1.75e-05,4.1e-06,5,2752,OK,total cable 254; edges_examined 7; find_steps 5; pre_key_reads 13; pre_placements 13; unions 7
+F,cable_master,kruskal,master case 15-26,32,41,5.12e-05,1.7e-06,40,7008,OK,total cable 928; edges_examined 38; find_steps 40; pre_key_reads 41; pre_placements 41; unions 31
+F,cable_master,kruskal,master case 11-25,128,128,0.0001366,6.2e-06,101,26656,OK,total cable 6654; edges_examined 128; find_steps 101; pre_key_reads 128; pre_placements 128; unions 127
+F,cable_master,kruskal,master case 56-47,511,511,0.0005736,1.35e-05,504,121264,OK,total cable 26281; edges_examined 511; find_steps 504; pre_key_reads 511; pre_placements 511; unions 510
+F,cable_master,kruskal,master case 4-48,2055,2363,0.0027555,3.23e-05,3367,544232,OK,total cable 64357; edges_examined 2362; find_steps 3367; pre_key_reads 2363; pre_placements 2363; unions 2054
+F,cable_master,kruskal,"synthetic graph, seed 4, E = 1.5 V",4096,6143,0.0073354,0.000199,9373,1607696,OK,total cable 152821; edges_examined 6143; find_steps 9373; pre_key_reads 6143; pre_placements 6143; unions 4095
+F,cable_master,prim_array,master case 1-02,8,13,1.13e-05,2.3e-06,64,1832,OK,total cable 254; edges_examined 26; key_scans 64
+F,cable_master,prim_array,master case 15-26,32,41,6.36e-05,3.4e-06,1024,5800,OK,total cable 928; edges_examined 82; key_scans 1024
+F,cable_master,prim_array,master case 11-25,128,128,0.000623,9.1e-06,16384,23816,OK,total cable 6654; edges_examined 256; key_scans 16384
+F,cable_master,prim_array,master case 56-47,511,511,0.00963,0.000249,261121,111640,OK,total cable 26281; edges_examined 1022; key_scans 261121
+F,cable_master,prim_array,master case 4-48,2055,2363,0.159021,0.00149,4223025,496064,OK,total cable 64357; edges_examined 4726; key_scans 4223025
+F,cable_master,prim_array,"synthetic graph, seed 4, E = 1.5 V",4096,6143,0.641595,0.00331,16777216,1149912,OK,total cable 152821; edges_examined 12286; key_scans 16777216
+D,alarm_queue,heap,pool of 500 alarms from 1-44,500,,0.0015305,1.22e-05,6655,41224,OK,"mean wait 70.2 ticks, max wait 432; comparisons 6655; moves 8213; pre_comparisons 2276; pre_moves 4500; queue_ops 1000"
+D,alarm_queue,heap,pool of 1000 alarms from 1-44,1000,,0.0033791,4.68e-05,15547,41228,OK,"mean wait 132.3 ticks, max wait 887; comparisons 15547; moves 19203; pre_comparisons 5052; pre_moves 10000; queue_ops 2000"
+D,alarm_queue,heap,pool of 2000 alarms from 1-44,2000,,0.0078449,0.000113,36087,164104,OK,"mean wait 256.2 ticks, max wait 1778; comparisons 36087; moves 44773; pre_comparisons 11104; pre_moves 22000; queue_ops 4000"
+D,alarm_queue,heap,pool of 4000 alarms from 1-44,4000,,0.0181005,0.000516,82764,329420,OK,"mean wait 543.5 ticks, max wait 3578; comparisons 82764; moves 101851; pre_comparisons 24208; pre_moves 48000; queue_ops 8000"
+D,alarm_queue,heap,pool of 8000 alarms from 1-44,8000,,0.0395579,0.000387,186832,889068,OK,"mean wait 1308.6 ticks, max wait 7210; comparisons 186832; moves 226783; pre_comparisons 52416; pre_moves 104000; queue_ops 16000"
+D,alarm_queue,heap,pool of 16000 alarms from 1-44,16000,,0.0871105,0.00127,419082,1955120,OK,"mean wait 2858.2 ticks, max wait 14407; comparisons 419082; moves 507763; pre_comparisons 112832; pre_moves 224000; queue_ops 32000"
+D,alarm_queue,heap,pool of 32000 alarms from 1-44,32000,,0.198594,0.00254,922142,3966384,OK,"mean wait 5576.0 ticks, max wait 29175; comparisons 922142; moves 1120167; pre_comparisons 241664; pre_moves 480000; queue_ops 64000"
+D,alarm_queue,sorted_list,pool of 500 alarms from 1-44,500,,0.0015495,6.2e-06,8135,41224,OK,"mean wait 70.2 ticks, max wait 432; comparisons 8135; moves 7700; pre_comparisons 2276; pre_moves 4500"
+D,alarm_queue,sorted_list,pool of 1000 alarms from 1-44,1000,,0.0040912,2.04e-05,25525,41224,OK,"mean wait 132.3 ticks, max wait 887; comparisons 25525; moves 24635; pre_comparisons 5052; pre_moves 10000"
+D,alarm_queue,sorted_list,pool of 2000 alarms from 1-44,2000,,0.0139919,0.000386,100613,164104,OK,"mean wait 256.2 ticks, max wait 1778; comparisons 100613; moves 98832; pre_comparisons 11104; pre_moves 22000"
+D,alarm_queue,sorted_list,pool of 4000 alarms from 1-44,4000,,0.0518886,0.00117,418874,329172,OK,"mean wait 543.5 ticks, max wait 3578; comparisons 418874; moves 415293; pre_comparisons 24208; pre_moves 48000"
+D,alarm_queue,sorted_list,pool of 8000 alarms from 1-44,8000,,0.26749,0.00258,2345816,811344,OK,"mean wait 1308.6 ticks, max wait 7210; comparisons 2345816; moves 2338603; pre_comparisons 52416; pre_moves 104000"
+D,alarm_queue,sorted_list,pool of 16000 alarms from 1-44,16000,,1.20238,0.00712,10804867,1776752,OK,"mean wait 2858.2 ticks, max wait 14407; comparisons 10804867; moves 10790457; pre_comparisons 112832; pre_moves 224000"
+D,alarm_queue,sorted_list,pool of 32000 alarms from 1-44,32000,,4.53593,0.0665,39049161,3709456,OK,"mean wait 5576.0 ticks, max wait 29175; comparisons 39049161; moves 39019983; pre_comparisons 241664; pre_moves 480000"
+A,knapsack_exhaustive,exhaustive,"pool of 6 crates, capacity 40% of their weight",6,21,1.04e-05,1.2e-06,64,144,OK,value 208; subsets 64
+A,knapsack_exhaustive,exhaustive,"pool of 9 crates, capacity 40% of their weight",9,38,7.24e-05,1.5e-06,512,264,OK,value 307; subsets 512
+A,knapsack_exhaustive,exhaustive,"pool of 13 crates, capacity 40% of their weight",13,57,0.0011465,5.9e-06,8192,360,OK,value 476; subsets 8192
+A,knapsack_exhaustive,exhaustive,"pool of 18 crates, capacity 40% of their weight",18,75,0.0357533,0.000127,262144,432,OK,value 719; subsets 262144
+A,knapsack_exhaustive,exhaustive,"pool of 25 crates, capacity 40% of their weight",25,98,4.5832,0.0107,33554432,488,OK,value 1060; subsets 33554432
+A,knapsack_exhaustive,exhaustive,,35,,,,,,DNF,a run took more than 300 s
+A,knapsack_exhaustive,dp,"pool of 6 crates, capacity 40% of their weight",6,21,1.51e-05,3.3e-06,78,1609,OK,value 208; cells 78; items 6
+A,knapsack_exhaustive,dp,"pool of 9 crates, capacity 40% of their weight",9,38,3.54e-05,3.1e-06,255,2846,OK,value 307; cells 255; items 9
+A,knapsack_exhaustive,dp,"pool of 13 crates, capacity 40% of their weight",13,57,7.65e-05,2.1e-06,611,6391,OK,value 476; cells 611; items 13
+A,knapsack_exhaustive,dp,"pool of 18 crates, capacity 40% of their weight",18,75,0.000137,1.42e-05,1179,10773,OK,value 719; cells 1179; items 18
+A,knapsack_exhaustive,dp,"pool of 25 crates, capacity 40% of their weight",25,98,0.00025,4.9e-06,2230,15216,OK,value 1060; cells 2230; items 25
+A,knapsack_exhaustive,dp,"pool of 35 crates, capacity 40% of their weight",35,139,0.0005282,1.48e-05,4551,24089,OK,value 1491; cells 4551; items 35

@@ -1,0 +1,74 @@
+Master dataset: master_release_v1
+
+Campaign on case 1-44 (tier L, Coastal Cyclone)
+781 locations, 1150 roads, truck capacity 4100 kg, targets 362, 699, 124
+Checks run every day:
+  route: route uses only open roads and its cost adds up
+  load: load fits the truck and its value adds up
+  windows: staffed windows are available and pairwise compatible
+  alarms: one alarm per tick, always the most urgent one waiting
+  cable: cable connects every reachable location without cycles
+
+Day 1: Normal (no roads blocked, destination 362)
+  Route: round trip, cost 248 via 4 roads out (fewest-roads routes: 266); 781 locations reachable
+  Load: 576 of 1021 crates, 4100 kg, value 38311 (value-per-kg greedy: 38309, 100.0%)
+  Windows: 70 of 1108 available staffed, value 4985 (most valuable first: 2946); at most 78 windows possible
+  Alarms: 2855 released; mean wait 365.0 ticks, priority 9-10 mean wait 0.2, longest wait 2552
+  Cable: 780 roads linking 781 locations, total cost 29483
+  Checks OK: route, load, windows, alarms, cable
+
+Day 2: Storm (39 roads blocked, destination 699)
+  Route: round trip, cost 534 via 7 roads out (fewest-roads routes: 564); 764 locations reachable
+  Load: 295 of 445 crates, 4100 kg, value 17255 (value-per-kg greedy: 17253, 100.0%)
+  Windows: 76 of 1108 available staffed, value 5309 (most valuable first: 3358); at most 81 windows possible
+  Alarms: 2856 released, extra priority-9 alarm at tick 0; mean wait 364.9 ticks, priority 9-10 mean wait 0.2, longest wait 2552
+  Cable: 763 roads linking 764 locations, total cost 29081
+  Checks OK: route, load, windows, alarms, cable
+
+Day 3: Food shortage (139 roads blocked, destination 124)
+  Route: round trip, cost 440 via 9 roads out (fewest-roads routes: 454); 747 locations reachable
+  Load: 150 of 150 crates, 2240 kg, value 4391 (value-per-kg greedy: 4391, 100.0%)
+  Windows: 75 of 1108 available staffed, value 5084 (most valuable first: 3183); at most 80 windows possible
+  Alarms: 2855 released; mean wait 365.0 ticks, priority 9-10 mean wait 0.2, longest wait 2552
+  Cable: 746 roads linking 747 locations, total cost 30080
+  Checks OK: route, load, windows, alarms, cable
+
+Day 4: Dangerous area (113 roads blocked, destination 362)
+  Route: round trip, cost 266 via 4 roads out (fewest-roads routes: 266); 753 locations reachable
+  Load: none (depot empty, every crate was delivered on earlier days)
+  Windows: 72 of 1108 available staffed, value 5188 (most valuable first: 2987); at most 80 windows possible
+  Alarms: 2855 released; mean wait 365.0 ticks, priority 9-10 mean wait 0.2, longest wait 2552
+  Cable: 752 roads linking 753 locations, total cost 30166
+  Checks OK: route, load, windows, alarms, cable
+
+Day 5: Medical emergency (132 roads blocked, destination 699)
+  Route: round trip, cost 366 via 9 roads out (fewest-roads routes: 388); 747 locations reachable
+  Load: none (depot empty, every crate was delivered on earlier days)
+  Windows: 68 of 1108 available staffed, value 4961 (most valuable first: 2920); at most 77 windows possible
+  Alarms: 2856 released, extra priority-10 alarm at tick 0; mean wait 364.9 ticks, priority 9-10 mean wait 0.2, longest wait 2552
+  Cable: 746 roads linking 747 locations, total cost 30048
+  Checks OK: route, load, windows, alarms, cable
+
+Day 6: Flood (423 roads blocked, destination 124)
+  Route: round trip, cost 440 via 9 roads out (fewest-roads routes: 456); 600 locations reachable
+  Load: none (depot empty, every crate was delivered on earlier days)
+  Windows: 70 of 1108 available staffed, value 4985 (most valuable first: 2946); at most 78 windows possible
+  Alarms: 2855 released; mean wait 365.0 ticks, priority 9-10 mean wait 0.2, longest wait 2552
+  Cable: 599 roads linking 600 locations, total cost 28399
+  Checks OK: route, load, windows, alarms, cable
+
+Day 7: Evacuation (423 roads blocked, destination 362)
+  Route: one-way, cost 392 via 11 roads out (fewest-roads routes: 392); 600 locations reachable
+  Load: none (evacuation day)
+  Windows: 76 of 1108 available staffed, value 5309 (most valuable first: 3358); at most 81 windows possible
+  Alarms: 2855 released; mean wait 365.0 ticks, priority 9-10 mean wait 0.2, longest wait 2552
+  Cable: 599 roads linking 600 locations, total cost 28399
+  Checks OK: route, windows, alarms, cable
+
+Totals over 7 days
+  Trips made: 7 of 7
+  Route cost: 2686 (fewest-roads routes: 2786)
+  Load value: 59957 (greedy: 59953, 100.0%)
+  Window value: 35821 (most valuable first: 21698, 60.6%)
+  Problems found by the checks: 0
+  Time over 7 days (s): route dijkstra 0.013, route bellman ford 0.009, load dp 0.614, load greedy 0.003, windows dp 0.020, windows value first 0.016, alarms heap 0.088, alarms sorted list 0.179, cable kruskal 0.009, cable prim 0.137

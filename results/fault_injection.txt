@@ -1,0 +1,43 @@
+Fault-injection tests
+
+Each fault is planted in a temporary copy of src/ and the whole test suite is run against it.
+The suite must fail for every fault.
+
+Without faults: 61 tests, result OK
+
+Fault: wrong boundary: a crate exactly as heavy as the capacity is never loaded (inventory.py)
+  Result: FAILED (failures=81)
+  FAIL: test_crate_exactly_at_capacity
+  FAIL: test_random_against_brute_force
+  FAIL: test_every_tier_s_claim (67 sub-cases)
+  FAIL: test_47_greedy_falls_short_and_dp_is_feasible (12 sub-cases)
+
+Fault: wrong tie rule: among equal priorities the later alarm is released first (alarms.py)
+  Result: FAILED (failures=5)
+  FAIL: test_random_against_reference
+  FAIL: test_seven_days_and_no_failed_checks (4 sub-cases)
+
+Fault: wrong boundary: touching windows are treated as overlapping (scheduling.py)
+  Result: FAILED (failures=895)
+  FAIL: test_every_tier_s_claim (893 sub-cases)
+  FAIL: test_random_against_brute_force
+  FAIL: test_touching_windows_are_compatible
+
+Fault: missing check: blocked roads stay on today's map (routes.py)
+  Result: FAILED (failures=8)
+  FAIL: test_blocked_roads_are_not_used
+  FAIL: test_random_against_brute_force
+  FAIL: test_seven_days_and_no_failed_checks (4 sub-cases)
+  FAIL: test_blocked_road_and_unreachable
+  FAIL: test_random_against_reference
+
+Fault: missing validation check: an overweight load is not reported (validation.py)
+  Result: FAILED (failures=1)
+  FAIL: test_load_check_catches_overweight
+
+Fault: union-find never detects a cycle (cable.py)
+  Result: FAILED (failures=5)
+  FAIL: test_random_against_brute_force
+  FAIL: test_seven_days_and_no_failed_checks (4 sub-cases)
+
+Summary: 6 of 6 faults caught by the test suite.

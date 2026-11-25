@@ -1,0 +1,5 @@
+CPU: AMD Ryzen 7 8845HS w/ Radeon 780M Graphics
+Logical cores: 16 (runs are single-threaded)
+RAM: 15.3 GB
+OS: Windows-11-10.0.26300-SP0
+Python: 3.12.8 (CPython)

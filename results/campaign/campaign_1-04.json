@@ -1,0 +1,1366 @@
+{
+ "case_id": "1-04",
+ "tier": "S",
+ "scenario": 5,
+ "V": 10,
+ "E": 11,
+ "capacity": 51,
+ "targets": [
+  2,
+  9,
+  3
+ ],
+ "refused": [],
+ "days": [
+  {
+   "day": 1,
+   "event": "Normal",
+   "checks": [
+    "route",
+    "load",
+    "windows",
+    "alarms",
+    "cable"
+   ],
+   "problems": [],
+   "blocked": [],
+   "destination": 2,
+   "reachable": 10,
+   "route": {
+    "nodes": [
+     0,
+     1,
+     2
+    ],
+    "roads": [
+     0,
+     1
+    ],
+    "cost": 104,
+    "back_nodes": [
+     2,
+     1,
+     0
+    ],
+    "fewest_nodes": [
+     0,
+     1,
+     2
+    ],
+    "fewest_cost": 104
+   },
+   "trip": "round trip",
+   "time": {
+    "route_dijkstra": 0.00021820000029038056,
+    "route_bellman_ford": 1.0299999757990008e-05,
+    "load_dp": 0.00013030000036451383,
+    "load_greedy": 2.7999999929306796e-05,
+    "windows_dp": 2.629999971759389e-05,
+    "windows_value_first": 1.9999999949504854e-05,
+    "alarms_heap": 5.499999997482519e-05,
+    "alarms_sorted_list": 3.550000019458821e-05,
+    "cable_kruskal": 0.00013589999980467837,
+    "cable_prim": 2.8300000394665403e-05
+   },
+   "load": {
+    "value": 529,
+    "crates": 7,
+    "weight": 51,
+    "greedy_value": 526,
+    "chosen": [
+     1,
+     7,
+     9,
+     10,
+     11,
+     13,
+     20
+    ],
+    "stock_before": 20
+   },
+   "windows": {
+    "available": 13,
+    "value": 222,
+    "staffed": 4,
+    "chosen": [
+     10,
+     16,
+     15,
+     5
+    ],
+    "baseline_value": 197,
+    "baseline_chosen": [
+     3,
+     15,
+     5
+    ],
+    "max_count": 4
+   },
+   "alarms": {
+    "released": 24,
+    "mean_wait": 3.25,
+    "max_wait": 17,
+    "urgent_mean_wait": 0.625,
+    "extra": null,
+    "curve": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      10,
+      4
+     ],
+     [
+      11,
+      6
+     ],
+     [
+      12,
+      7
+     ],
+     [
+      13,
+      6
+     ],
+     [
+      14,
+      6
+     ],
+     [
+      15,
+      9
+     ],
+     [
+      16,
+      8
+     ],
+     [
+      17,
+      7
+     ],
+     [
+      18,
+      6
+     ],
+     [
+      19,
+      5
+     ],
+     [
+      20,
+      4
+     ],
+     [
+      21,
+      3
+     ],
+     [
+      22,
+      2
+     ],
+     [
+      23,
+      1
+     ],
+     [
+      24,
+      0
+     ]
+    ]
+   },
+   "cable": {
+    "total": 486,
+    "roads": 9,
+    "locations": 10
+   }
+  },
+  {
+   "day": 2,
+   "event": "Storm",
+   "checks": [
+    "route",
+    "load",
+    "windows",
+    "alarms",
+    "cable"
+   ],
+   "problems": [],
+   "blocked": [
+    1
+   ],
+   "destination": 9,
+   "reachable": 9,
+   "route": {
+    "nodes": [
+     0,
+     1,
+     4,
+     5,
+     7,
+     9
+    ],
+    "roads": [
+     0,
+     3,
+     6,
+     8,
+     10
+    ],
+    "cost": 511,
+    "back_nodes": [
+     9,
+     7,
+     5,
+     4,
+     1,
+     0
+    ],
+    "fewest_nodes": [
+     0,
+     1,
+     3,
+     5,
+     7,
+     9
+    ],
+    "fewest_cost": 599
+   },
+   "trip": "round trip",
+   "time": {
+    "route_dijkstra": 2.0699999822682003e-05,
+    "route_bellman_ford": 7.000000096013537e-06,
+    "load_dp": 7.699999969190685e-05,
+    "load_greedy": 1.4199999895936344e-05,
+    "windows_dp": 2.029999996011611e-05,
+    "windows_value_first": 1.6800000139483018e-05,
+    "alarms_heap": 5.0099999953090446e-05,
+    "alarms_sorted_list": 3.399999968678458e-05,
+    "cable_kruskal": 2.8299999939918052e-05,
+    "cable_prim": 1.3500000022759195e-05
+   },
+   "load": {
+    "value": 290,
+    "crates": 5,
+    "weight": 50,
+    "greedy_value": 290,
+    "chosen": [
+     6,
+     8,
+     14,
+     17,
+     19
+    ],
+    "stock_before": 13
+   },
+   "windows": {
+    "available": 13,
+    "value": 275,
+    "staffed": 4,
+    "chosen": [
+     10,
+     16,
+     15,
+     14
+    ],
+    "baseline_value": 265,
+    "baseline_chosen": [
+     4,
+     14,
+     9,
+     12
+    ],
+    "max_count": 5
+   },
+   "alarms": {
+    "released": 25,
+    "mean_wait": 4.08,
+    "max_wait": 19,
+    "urgent_mean_wait": 0.5555555555555556,
+    "extra": 9,
+    "curve": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      9,
+      6
+     ],
+     [
+      10,
+      5
+     ],
+     [
+      11,
+      7
+     ],
+     [
+      12,
+      8
+     ],
+     [
+      13,
+      7
+     ],
+     [
+      14,
+      7
+     ],
+     [
+      15,
+      10
+     ],
+     [
+      16,
+      9
+     ],
+     [
+      17,
+      8
+     ],
+     [
+      18,
+      7
+     ],
+     [
+      19,
+      6
+     ],
+     [
+      20,
+      5
+     ],
+     [
+      21,
+      4
+     ],
+     [
+      22,
+      3
+     ],
+     [
+      23,
+      2
+     ],
+     [
+      24,
+      1
+     ],
+     [
+      25,
+      0
+     ]
+    ]
+   },
+   "cable": {
+    "total": 431,
+    "roads": 8,
+    "locations": 9
+   }
+  },
+  {
+   "day": 3,
+   "event": "Food shortage",
+   "checks": [
+    "route",
+    "load",
+    "windows",
+    "alarms",
+    "cable"
+   ],
+   "problems": [],
+   "blocked": [
+    5,
+    9
+   ],
+   "destination": 3,
+   "reachable": 9,
+   "route": {
+    "nodes": [
+     0,
+     1,
+     3
+    ],
+    "roads": [
+     0,
+     2
+    ],
+    "cost": 112,
+    "back_nodes": [
+     3,
+     1,
+     0
+    ],
+    "fewest_nodes": [
+     0,
+     1,
+     3
+    ],
+    "fewest_cost": 112
+   },
+   "trip": "round trip",
+   "time": {
+    "route_dijkstra": 1.650000012887176e-05,
+    "route_bellman_ford": 5.699999746866524e-06,
+    "load_dp": 4.529999978331034e-05,
+    "load_greedy": 7.999999979801942e-06,
+    "windows_dp": 1.900000006571645e-05,
+    "windows_value_first": 1.560000009703799e-05,
+    "alarms_heap": 4.5199999931355705e-05,
+    "alarms_sorted_list": 3.2500000088475645e-05,
+    "cable_kruskal": 2.189999986512703e-05,
+    "cable_prim": 1.2700000297627412e-05
+   },
+   "load": {
+    "value": 303,
+    "crates": 5,
+    "weight": 51,
+    "greedy_value": 303,
+    "chosen": [
+     2,
+     5,
+     15,
+     16,
+     18
+    ],
+    "stock_before": 8
+   },
+   "windows": {
+    "available": 13,
+    "value": 275,
+    "staffed": 4,
+    "chosen": [
+     10,
+     16,
+     15,
+     14
+    ],
+    "baseline_value": 266,
+    "baseline_chosen": [
+     3,
+     4,
+     14
+    ],
+    "max_count": 5
+   },
+   "alarms": {
+    "released": 24,
+    "mean_wait": 3.25,
+    "max_wait": 17,
+    "urgent_mean_wait": 0.625,
+    "extra": null,
+    "curve": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      10,
+      4
+     ],
+     [
+      11,
+      6
+     ],
+     [
+      12,
+      7
+     ],
+     [
+      13,
+      6
+     ],
+     [
+      14,
+      6
+     ],
+     [
+      15,
+      9
+     ],
+     [
+      16,
+      8
+     ],
+     [
+      17,
+      7
+     ],
+     [
+      18,
+      6
+     ],
+     [
+      19,
+      5
+     ],
+     [
+      20,
+      4
+     ],
+     [
+      21,
+      3
+     ],
+     [
+      22,
+      2
+     ],
+     [
+      23,
+      1
+     ],
+     [
+      24,
+      0
+     ]
+    ]
+   },
+   "cable": {
+    "total": 408,
+    "roads": 8,
+    "locations": 9
+   }
+  },
+  {
+   "day": 4,
+   "event": "Dangerous area",
+   "checks": [
+    "route",
+    "load",
+    "windows",
+    "alarms",
+    "cable"
+   ],
+   "problems": [],
+   "blocked": [
+    3
+   ],
+   "destination": 2,
+   "reachable": 10,
+   "route": {
+    "nodes": [
+     0,
+     1,
+     2
+    ],
+    "roads": [
+     0,
+     1
+    ],
+    "cost": 104,
+    "back_nodes": [
+     2,
+     1,
+     0
+    ],
+    "fewest_nodes": [
+     0,
+     1,
+     2
+    ],
+    "fewest_cost": 104
+   },
+   "trip": "round trip",
+   "time": {
+    "route_dijkstra": 1.44999999065476e-05,
+    "route_bellman_ford": 5.999999757477781e-06,
+    "load_dp": 1.7800000023271423e-05,
+    "load_greedy": 3.600000127335079e-06,
+    "windows_dp": 1.629999997021514e-05,
+    "windows_value_first": 1.4000000192027073e-05,
+    "alarms_heap": 4.439999975147657e-05,
+    "alarms_sorted_list": 3.689999994094251e-05,
+    "cable_kruskal": 3.199999991920777e-05,
+    "cable_prim": 1.829999973779195e-05
+   },
+   "load": {
+    "value": 99,
+    "crates": 3,
+    "weight": 42,
+    "greedy_value": 99,
+    "chosen": [
+     3,
+     4,
+     12
+    ],
+    "stock_before": 3
+   },
+   "windows": {
+    "available": 12,
+    "value": 290,
+    "staffed": 4,
+    "chosen": [
+     3,
+     4,
+     12,
+     14
+    ],
+    "baseline_value": 290,
+    "baseline_chosen": [
+     3,
+     4,
+     14,
+     12
+    ],
+    "max_count": 4
+   },
+   "alarms": {
+    "released": 24,
+    "mean_wait": 3.25,
+    "max_wait": 17,
+    "urgent_mean_wait": 0.625,
+    "extra": null,
+    "curve": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      10,
+      4
+     ],
+     [
+      11,
+      6
+     ],
+     [
+      12,
+      7
+     ],
+     [
+      13,
+      6
+     ],
+     [
+      14,
+      6
+     ],
+     [
+      15,
+      9
+     ],
+     [
+      16,
+      8
+     ],
+     [
+      17,
+      7
+     ],
+     [
+      18,
+      6
+     ],
+     [
+      19,
+      5
+     ],
+     [
+      20,
+      4
+     ],
+     [
+      21,
+      3
+     ],
+     [
+      22,
+      2
+     ],
+     [
+      23,
+      1
+     ],
+     [
+      24,
+      0
+     ]
+    ]
+   },
+   "cable": {
+    "total": 522,
+    "roads": 9,
+    "locations": 10
+   }
+  },
+  {
+   "day": 5,
+   "event": "Medical emergency",
+   "checks": [
+    "windows",
+    "alarms",
+    "cable"
+   ],
+   "problems": [],
+   "blocked": [
+    10
+   ],
+   "destination": 9,
+   "reachable": 9,
+   "route": null,
+   "trip": "skipped: destination not reachable on today's map",
+   "time": {
+    "route_dijkstra": 1.5799999800947262e-05,
+    "route_bellman_ford": 7.79999982114532e-06,
+    "windows_dp": 3.130000004603062e-05,
+    "windows_value_first": 1.5699999948992627e-05,
+    "alarms_heap": 5.430000010164804e-05,
+    "alarms_sorted_list": 4.8299999889422907e-05,
+    "cable_kruskal": 3.0300000162242213e-05,
+    "cable_prim": 1.8700000055105193e-05
+   },
+   "load": null,
+   "windows": {
+    "available": 13,
+    "value": 290,
+    "staffed": 4,
+    "chosen": [
+     3,
+     4,
+     12,
+     14
+    ],
+    "baseline_value": 290,
+    "baseline_chosen": [
+     3,
+     4,
+     14,
+     12
+    ],
+    "max_count": 4
+   },
+   "alarms": {
+    "released": 25,
+    "mean_wait": 4.08,
+    "max_wait": 19,
+    "urgent_mean_wait": 0.5555555555555556,
+    "extra": 10,
+    "curve": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      9,
+      6
+     ],
+     [
+      10,
+      5
+     ],
+     [
+      11,
+      7
+     ],
+     [
+      12,
+      8
+     ],
+     [
+      13,
+      7
+     ],
+     [
+      14,
+      7
+     ],
+     [
+      15,
+      10
+     ],
+     [
+      16,
+      9
+     ],
+     [
+      17,
+      8
+     ],
+     [
+      18,
+      7
+     ],
+     [
+      19,
+      6
+     ],
+     [
+      20,
+      5
+     ],
+     [
+      21,
+      4
+     ],
+     [
+      22,
+      3
+     ],
+     [
+      23,
+      2
+     ],
+     [
+      24,
+      1
+     ],
+     [
+      25,
+      0
+     ]
+    ]
+   },
+   "cable": {
+    "total": 478,
+    "roads": 8,
+    "locations": 9
+   }
+  },
+  {
+   "day": 6,
+   "event": "Flood",
+   "checks": [
+    "route",
+    "load",
+    "windows",
+    "alarms",
+    "cable"
+   ],
+   "problems": [],
+   "blocked": [
+    1,
+    3,
+    5,
+    9,
+    10
+   ],
+   "destination": 3,
+   "reachable": 7,
+   "route": {
+    "nodes": [
+     0,
+     1,
+     3
+    ],
+    "roads": [
+     0,
+     2
+    ],
+    "cost": 112,
+    "back_nodes": [
+     3,
+     1,
+     0
+    ],
+    "fewest_nodes": [
+     0,
+     1,
+     3
+    ],
+    "fewest_cost": 112
+   },
+   "trip": "round trip",
+   "time": {
+    "route_dijkstra": 2.0400000266818097e-05,
+    "route_bellman_ford": 6.100000064179767e-06,
+    "load_dp": 1.3999997463542968e-06,
+    "load_greedy": 1.2000000424450263e-06,
+    "windows_dp": 2.5499999992462108e-05,
+    "windows_value_first": 2.3300000066228677e-05,
+    "alarms_heap": 7.150000010369695e-05,
+    "alarms_sorted_list": 4.960000023856992e-05,
+    "cable_kruskal": 2.1500000002561137e-05,
+    "cable_prim": 1.2099999821657548e-05
+   },
+   "load": {
+    "value": 0,
+    "crates": 0,
+    "weight": 0,
+    "greedy_value": 0,
+    "chosen": [],
+    "stock_before": 0
+   },
+   "windows": {
+    "available": 13,
+    "value": 222,
+    "staffed": 4,
+    "chosen": [
+     10,
+     16,
+     15,
+     5
+    ],
+    "baseline_value": 197,
+    "baseline_chosen": [
+     3,
+     15,
+     5
+    ],
+    "max_count": 4
+   },
+   "alarms": {
+    "released": 24,
+    "mean_wait": 3.25,
+    "max_wait": 17,
+    "urgent_mean_wait": 0.625,
+    "extra": null,
+    "curve": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      10,
+      4
+     ],
+     [
+      11,
+      6
+     ],
+     [
+      12,
+      7
+     ],
+     [
+      13,
+      6
+     ],
+     [
+      14,
+      6
+     ],
+     [
+      15,
+      9
+     ],
+     [
+      16,
+      8
+     ],
+     [
+      17,
+      7
+     ],
+     [
+      18,
+      6
+     ],
+     [
+      19,
+      5
+     ],
+     [
+      20,
+      4
+     ],
+     [
+      21,
+      3
+     ],
+     [
+      22,
+      2
+     ],
+     [
+      23,
+      1
+     ],
+     [
+      24,
+      0
+     ]
+    ]
+   },
+   "cable": {
+    "total": 381,
+    "roads": 6,
+    "locations": 7
+   }
+  },
+  {
+   "day": 7,
+   "event": "Evacuation",
+   "checks": [
+    "windows",
+    "alarms",
+    "cable"
+   ],
+   "problems": [],
+   "blocked": [
+    1,
+    3,
+    5,
+    9,
+    10
+   ],
+   "destination": 2,
+   "reachable": 7,
+   "route": null,
+   "trip": "skipped: destination not reachable on today's map",
+   "time": {
+    "route_dijkstra": 1.0100000054080738e-05,
+    "route_bellman_ford": 4.200000148557592e-06,
+    "windows_dp": 2.010000025620684e-05,
+    "windows_value_first": 1.650000012887176e-05,
+    "alarms_heap": 4.6099999963189475e-05,
+    "alarms_sorted_list": 3.999999989900971e-05,
+    "cable_kruskal": 2.3800000235496555e-05,
+    "cable_prim": 2.080000012938399e-05
+   },
+   "load": null,
+   "windows": {
+    "available": 13,
+    "value": 275,
+    "staffed": 4,
+    "chosen": [
+     10,
+     16,
+     15,
+     14
+    ],
+    "baseline_value": 265,
+    "baseline_chosen": [
+     4,
+     14,
+     9,
+     12
+    ],
+    "max_count": 5
+   },
+   "alarms": {
+    "released": 24,
+    "mean_wait": 3.25,
+    "max_wait": 17,
+    "urgent_mean_wait": 0.625,
+    "extra": null,
+    "curve": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      2
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      4
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      7,
+      4
+     ],
+     [
+      8,
+      4
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      10,
+      4
+     ],
+     [
+      11,
+      6
+     ],
+     [
+      12,
+      7
+     ],
+     [
+      13,
+      6
+     ],
+     [
+      14,
+      6
+     ],
+     [
+      15,
+      9
+     ],
+     [
+      16,
+      8
+     ],
+     [
+      17,
+      7
+     ],
+     [
+      18,
+      6
+     ],
+     [
+      19,
+      5
+     ],
+     [
+      20,
+      4
+     ],
+     [
+      21,
+      3
+     ],
+     [
+      22,
+      2
+     ],
+     [
+      23,
+      1
+     ],
+     [
+      24,
+      0
+     ]
+    ]
+   },
+   "cable": {
+    "total": 381,
+    "roads": 6,
+    "locations": 7
+   }
+  }
+ ],
+ "total": {
+  "trips": 5,
+  "route_cost": 943,
+  "fewest_route_cost": 1031,
+  "load_value": 1221,
+  "greedy_load_value": 1218,
+  "window_value": 1849,
+  "baseline_window_value": 1770,
+  "problems": 0
+ }
+}

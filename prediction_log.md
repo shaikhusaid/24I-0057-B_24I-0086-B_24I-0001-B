@@ -53,7 +53,21 @@ comparisons; between n = 125 and 4000 the log factor adds about 0.1 to the slope
 most about one crate's value at the end. Windows of the pooled cases overlap a lot (tier L cases have hundreds
 of overlaps per window), so a long valuable window blocks many others and the value-first rule loses about half.
 
-After the run: (to be filled in)
+After the run (2026-11-21, results/results.csv): 14 of the 16 numbers predicted above held.
+
+- Held: DP slope in n 1.01; DP at n = 4000 took 0.410 s; greedy slope 1.19 and 0.0098 s at n = 4000; DP was
+  42 times slower than the greedy; DP slope in W 1.02 and 1.01 s at W = 8000; greedy slope in W 0.02; greedy
+  value 99.99% to 100% of the optimum from n = 1000; interval DP slope 1.18 and 0.064 s at n = 16000;
+  earliest finish slope 1.16; most-valuable-first slope 1.14; shortest-first 96.9% of the best count at n = 16000.
+- Wrong: most-valuable-first took 0.698 times the DP time at n = 1000, just under the 0.7 we allowed. Both are
+  O(n log n) with similar constants, so the band was too narrow; at the other six sizes the ratio was 0.73 to 0.92.
+- Wrong: most-valuable-first reached 69.6% of the optimal window value at n = 16000, outside 30% to 60%. Up to
+  n = 8000 it behaved as predicted (84% at n = 250 falling to 46% at 4000 and 49% at 8000). The windows added
+  between 8000 and 16000 come from later pooled cases that overlap much less (the optimum jumps from 16,186 to
+  63,856 when n doubles), so a long window blocks fewer others. We predicted one size from the overlap of the
+  first case and did not check how overlap changes along the pool.
+- Noted: the DP at W = 8000 had an IQR of 0.23 s (22% of the median), against at most 7% at every other size of
+  the round; that point is the least reliable of the round.
 
 ## Round 2: modules B and F
 
@@ -87,7 +101,23 @@ counting sort is almost linear; Prim with an array scans V keys V times, and at 
 Risk we see: on master networks the ids may follow the routes (as in case 6-48), which makes Bellman-Ford even
 faster; on the shuffled corridors this cannot happen.
 
-After the run: (to be filled in)
+After the run (2026-11-21, results/results.csv): 11 of the 13 numbers predicted above held.
+
+- Held: Dijkstra slope 1.04 and 0.0123 s at V = 4096; Bellman-Ford slope on master networks 1.45 (inside
+  0.9 to 1.5, at the edge); Bellman-Ford slope on corridors 2.01, and 446 times slower than Dijkstra at
+  V = 4000; level-by-level search fastest at all six sizes, slope 0.98; Kruskal slope 0.96 and 0.0073 s at
+  V = 4096; Prim 0.642 s at V = 4096, 88 times slower than Kruskal. Kruskal and Prim gave the same cable total
+  at every size.
+- Wrong: Bellman-Ford against Dijkstra on master networks was 3.3, 1.0, 162 and 0.8 times the Dijkstra time at
+  V = 128, 511, 2055 and 4096, not 0.5 to 2. The network closest to 2048 locations is case 4-48, a trap case of
+  type 48, where the cheapest routes are long chains: Bellman-Ford needed 791 passes. We assumed small hop
+  diameters for every master network and our stated risk pointed the other way (towards Bellman-Ford being
+  faster). Trap cases behave like corridors.
+- Wrong: Prim's slope was 1.79, just under 1.80. At V = 8 to 128 the fixed work per location outweighs the
+  V squared key scans; from V = 511 to 4096 alone the slope is 2.02.
+- Noted: Dijkstra on the corridor took 0.00226 s at V = 2000 and 0.00223 s at V = 4000 while its operation
+  count doubled (4,094 to 8,242 queue operations). The V = 2000 time is out of line with the rest of the series
+  and with its own operation count; we report it as measured and treat it as a timing outlier.
 
 ## Round 3: module D and exhaustive search for module A
 
@@ -116,4 +146,14 @@ Gray-code step does about one and a half times the work of one DP cell (find the
 and value, compare with the capacity and the best), so about 150 ns per subset, and 2^25 subsets take
 about 5.0 s.
 
-After the run: (to be filled in)
+After the run (2026-11-21, results/results.csv): all 9 numbers predicted above held.
+
+- Heap slope 1.17 and 0.199 s at m = 32000. Sorted list slope 1.97 and 4.54 s at m = 32000, 22.8 times slower
+  than the heap. Both queues gave the same waits at every size.
+- Exhaustive search: semi-log base 1.986 (95% CI 1.962 to 2.009), 4.58 s at n = 25, about 137 ns per subset
+  against the 150 ns we estimated. n = 35 was DNF; the fit puts it at about 4,200 s against our 5,200 s.
+  The DP took at most 0.00053 s and found the same value as exhaustive search at every n where both finished.
+- Closest call: the sorted list came out 23 times slower than the heap, inside 15 to 80 but under our central
+  figure of 33. Its slope (1.97) was steeper than we said (1.8), but its constant was smaller: at m = 4,000 the
+  pooled stream keeps fewer alarms waiting than case 6-48 did in the campaign (mean wait 544 ticks against
+  1,007), so scaling from 6-48 overstated the time at m = 32000.
